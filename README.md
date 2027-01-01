@@ -11,7 +11,7 @@ Semester project for **Mobile Application Development (CS02310)**, BS Software E
 | Salman Yaqoob | 70132110 |
 | Ather Bilal | 70136572 |
 
-Section: U. Instructor: TODO.
+Section: U. Instructor: Ma’am Mishal Firdous.
 
 ## Features
 
