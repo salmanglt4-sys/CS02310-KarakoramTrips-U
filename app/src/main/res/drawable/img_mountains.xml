@@ -1,0 +1,9 @@
+<!-- Local image: used for custom destinations and while an online photo loads -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp" android:height="200dp" android:viewportWidth="360" android:viewportHeight="200">
+    <path android:fillColor="#CFE4E5" android:pathData="M0,0 H360 V200 H0 Z" />
+    <path android:fillColor="#F0934A" android:pathData="M270,52m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+    <path android:fillColor="#8DBDBF" android:pathData="M0,150 L70,70 L120,120 L190,40 L260,120 L300,86 L360,140 V200 H0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M190,40 L166,68 L182,64 L192,76 L204,62 L214,68 Z" />
+    <path android:fillColor="#1C6F75" android:pathData="M0,176 L60,130 L120,168 L200,118 L280,172 L330,142 L360,162 V200 H0 Z" />
+</vector>

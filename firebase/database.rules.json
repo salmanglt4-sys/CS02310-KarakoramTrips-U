@@ -1,0 +1,12 @@
+{
+  "rules": {
+    "notices": {
+      ".read": "auth != null",
+      ".indexOn": ["time"],
+      "$noticeId": {
+        ".write": "auth != null && ((!data.exists() && newData.child('authorId').val() === auth.uid) || (data.child('authorId').val() === auth.uid && !newData.exists()))",
+        ".validate": "newData.hasChildren(['message', 'authorId', 'authorName', 'time']) && newData.child('message').isString() && newData.child('message').val().length <= 200"
+      }
+    }
+  }
+}

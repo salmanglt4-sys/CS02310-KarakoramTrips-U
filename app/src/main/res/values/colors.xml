@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Glacier teal and Hunza apricot -->
+    <color name="teal">#0B4F55</color>
+    <color name="teal_dark">#07363B</color>
+    <color name="snow">#E6F1F1</color>
+    <color name="apricot">#F0934A</color>
+    <color name="on_apricot">#2B1503</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- These change in dark mode (see values-night) -->
+    <color name="primary">#0B4F55</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="background">#F3F7F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#10282B</color>
+    <color name="text_muted">#4F6669</color>
+    <color name="outline">#B9C9CA</color>
+    <color name="tint">#DCEBEB</color>
+    <color name="danger">#B3261E</color>
+</resources>

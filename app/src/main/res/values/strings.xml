@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karakoram Trips</string>
+    <string name="tagline">Plan your journey north</string>
+
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Login and sign up -->
+    <string name="login">Log in</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_done">Logged in</string>
+    <string name="forgot">Forgot password?</string>
+    <string name="reset_sent">If this email has an account, a reset link is on its way</string>
+    <string name="go_sign_up">New here? Create an account</string>
+    <string name="sign_up">Create account</string>
+    <string name="sign_up_title">Start planning</string>
+    <string name="signup_done">Account created</string>
+    <string name="go_login">Already have an account? Log in</string>
+    <string name="name">Full name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Repeat password</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_notices">Notices</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="greeting">Salam, %1$s</string>
+    <string name="greeting_plain">Salam</string>
+    <string name="home_question">Where to next?</string>
+    <string name="next_trip">Next trip</string>
+    <string name="next_trip_info">%1$s, from %2$s</string>
+    <string name="no_next_trip">Nothing planned yet. Pick a place below, or start with a blank trip.</string>
+    <string name="planned">Planned</string>
+    <string name="ongoing">Ongoing</string>
+    <string name="completed">Completed</string>
+    <string name="plan_trip">Plan a trip</string>
+    <string name="place_ideas">Places to visit</string>
+
+    <!-- Trips -->
+    <string name="my_trips">My trips</string>
+    <string name="search_hint">Search by title or place</string>
+    <string name="all">All</string>
+    <string name="sort_by">Sort by</string>
+    <string-array name="sort_options">
+        <item>Start date</item>
+        <item>Title</item>
+        <item>Budget</item>
+    </string-array>
+    <string name="trips_empty">No trips yet.\nTap + to plan your first one.</string>
+    <string name="trips_no_match">No trips match your search.</string>
+    <string name="date_range">%1$s to %2$s</string>
+
+    <!-- Trip details and form -->
+    <string name="trip_details">Trip details</string>
+    <string name="add_trip">Plan a trip</string>
+    <string name="edit_trip">Edit trip</string>
+    <string name="edit">Edit</string>
+    <string name="save_trip">Save trip</string>
+    <string name="save_changes">Save changes</string>
+    <string name="title">Trip title</string>
+    <string name="destination">Destination</string>
+    <string name="choose_place">Choose a place</string>
+    <string name="start_date">Start date</string>
+    <string name="end_date">End date</string>
+    <string name="dates">Dates</string>
+    <string name="travellers">Travellers</string>
+    <string name="budget">Budget</string>
+    <string name="budget_pkr">Budget (PKR)</string>
+    <string name="status">Status</string>
+    <string name="notes">Notes</string>
+    <string name="no_notes">No notes added.</string>
+    <string name="trip_added">Trip added</string>
+    <string name="trip_updated">Trip updated</string>
+    <string name="trip_deleted">Trip deleted</string>
+    <string name="delete_title">Delete this trip?</string>
+    <string name="delete_message">\"%1$s\" will be removed. You cannot undo this.</string>
+    <string name="trip_photo">Photo of the destination</string>
+
+    <!-- Notices -->
+    <string name="notices_title">Travel notices</string>
+    <string name="notices_subtitle">Road and weather news from other travellers</string>
+    <string name="notice_hint">Share a notice</string>
+    <string name="post_notice">Post notice</string>
+    <string name="notice_author">%1$s, %2$s</string>
+    <string name="notice_posted">Notice posted</string>
+    <string name="notice_deleted">Notice deleted</string>
+    <string name="delete_notice">Delete notice</string>
+    <string name="delete_notice_title">Delete this notice?</string>
+    <string name="notices_empty">No notices yet. Post the first one.</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Edit profile</string>
+    <string name="phone">Phone</string>
+    <string name="city">Home city</string>
+    <string name="settings">Settings</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="not_set">Not set</string>
+    <string name="default_name">Traveller</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="logout">Log out</string>
+    <string name="logout_title">Log out?</string>
+    <string name="logout_message">Your trips stay saved in your account.</string>
+    <string name="logout_done">Logged out</string>
+
+    <!-- Errors -->
+    <string name="error_name">Enter your name</string>
+    <string name="error_email">Enter a valid email, like name@example.com</string>
+    <string name="error_email_used">This email already has an account</string>
+    <string name="error_password">Use at least 6 characters</string>
+    <string name="error_confirm">The passwords do not match</string>
+    <string name="error_login">Wrong email or password</string>
+    <string name="error_phone">Enter 10 to 13 digits, or leave it empty</string>
+    <string name="error_title">Enter a title</string>
+    <string name="error_destination">Enter or choose a destination</string>
+    <string name="error_start">Pick a start date</string>
+    <string name="error_end">Pick a date on or after the start</string>
+    <string name="error_travellers">Enter 1 to 50</string>
+    <string name="error_budget">Enter an amount in rupees</string>
+    <string name="error_form">Check the fields marked in red</string>
+    <string name="error_notice">Write a notice first</string>
+    <string name="error_offline">No internet connection</string>
+    <string name="error_load">Could not load everything. Try again.</string>
+    <string name="error_general">Something went wrong. Try again.</string>
+    <string name="error_profile_later">Account created, but your profile was not saved. Add it from Profile.</string>
+</resources>

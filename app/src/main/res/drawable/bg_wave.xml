@@ -1,0 +1,7 @@
+<!-- Lab 4 wave UI: a mountain ridge on top of two overlapping waves -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp" android:height="220dp" android:viewportWidth="360" android:viewportHeight="220">
+    <path android:fillColor="#F0934A" android:pathData="M0,0 H360 V186 C300,222 240,164 180,192 C120,220 60,176 0,206 Z" />
+    <path android:fillColor="#0B4F55" android:pathData="M0,0 H360 V174 C300,212 240,152 180,182 C120,212 60,164 0,196 Z" />
+    <path android:fillColor="#07363B" android:pathData="M0,0 H360 V96 L322,62 L296,88 L252,36 L210,84 L188,64 L140,108 L104,74 L62,112 L30,86 L0,110 Z" />
+</vector>
