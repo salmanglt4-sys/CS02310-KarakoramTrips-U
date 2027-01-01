@@ -8,10 +8,9 @@ Semester project for **Mobile Application Development (CS02310)**, BS Software E
 
 | Name | SAP ID |
 |---|---|
-| TODO | TODO |
-| TODO | TODO |
+| Salman Yaqoob | 70132110 |
 
-Section: TODO. Instructor: TODO.
+Section: U. Instructor: TODO.
 
 ## Features
 
